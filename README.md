@@ -83,12 +83,3 @@ This project includes a **GitHub Actions** workflow that automates testing, buil
 1. Open the web application.
 2. Upload an image.
 3. The model classifies the image and displays the top predictions.
-
-## Contributing
-Contributions are welcome! Feel free to submit issues or pull requests.
-
-## License
-This project is licensed under the MIT License.
-
-## Contact
-For any questions, reach out via email: [sahilsnaik00@gmail.com]
